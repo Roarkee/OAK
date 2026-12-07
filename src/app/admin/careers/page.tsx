@@ -132,7 +132,7 @@ export default async function AdminCareersPage() {
             <input
               name="location"
               required
-              placeholder="e.g. Addis Ababa / On-site"
+              placeholder="e.g. Airport City / On-site"
               className="w-full px-3 py-2 border rounded-sm focus:border-brand-gold"
             />
           </div>

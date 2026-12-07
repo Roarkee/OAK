@@ -15,9 +15,9 @@ export const metadata: Metadata = {
     "OAKS AFRICA GROUP is a premier engineering, architectural design, and general construction enterprise delivering commercial towers, residential estates, and civil infrastructure.",
   keywords: [
     "OAKS Africa Group",
-    "Engineering company Ethiopia",
-    "General Construction East Africa",
-    "Structural engineering Addis Ababa",
+    "Engineering company Ghana",
+    "General Construction West Africa",
+    "Structural engineering Accra",
     "Commercial building contractors",
     "Civil infrastructure Africa",
     "Architectural design",

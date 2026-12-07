@@ -158,7 +158,7 @@ export function ContactPageClient() {
     }
   };
 
-  const phone = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "251911234567";
+  const phone = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "+233 50 551 0023";
   const defaultMsg = encodeURIComponent(
     "Hello OAKS AFRICA GROUP, I would like to schedule an engineering consultation."
   );
@@ -177,7 +177,7 @@ export function ContactPageClient() {
               Corporate Office & Engineering Center
             </h3>
             <p className="text-sm text-brand-charcoal/80 leading-relaxed">
-              We welcome prospective clients, institutional investors, and municipal delegations to visit our headquarters in Addis Ababa.
+              We welcome prospective clients, institutional investors, and municipal delegations to visit our headquarters in Airport City.
             </p>
           </div>
 
@@ -187,7 +187,7 @@ export function ContactPageClient() {
               <div>
                 <span className="font-semibold text-brand-navy block">Physical Address</span>
                 <span className="text-brand-muted">
-                  Oaks Tower, 7th Floor, Bole Commercial Corridor, Addis Ababa, Ethiopia
+                  Oaks Tower, 7th Floor, Airport City, Accra, Ghana
                 </span>
               </div>
             </div>
@@ -399,7 +399,7 @@ export function ContactPageClient() {
                   type="text"
                   value={generalForm.location}
                   onChange={(e) => setGeneralForm({ ...generalForm, location: e.target.value })}
-                  placeholder="e.g. Addis Ababa, Bole"
+                  placeholder="e.g. Oaks Tower, 7th Floor, Airport City, Accra, Ghana"
                   className="w-full px-3.5 py-2.5 rounded-sm border border-brand-border text-sm focus:outline-none focus:border-brand-gold focus:ring-1 focus:ring-brand-gold"
                 />
               </div>

@@ -48,7 +48,7 @@ export async function POST(req: NextRequest) {
           title: "General Engineering & Construction Candidacy",
           slug: "general-engineering-candidacy",
           department: "General Talent Pool",
-          location: "Addis Ababa, Ethiopia",
+          location: "Oaks Tower, 7th Floor",
           employmentType: "Full-time",
           description: "General speculative application for future engineering, architectural, and project management appointments.",
           requirements: ["Relevant engineering degree or technical certification"],

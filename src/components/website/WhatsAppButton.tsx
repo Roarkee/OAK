@@ -11,7 +11,7 @@ export function WhatsAppButton() {
 
   if (isAdmin) return null;
 
-  const phone = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "251911234567";
+  const phone = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "+233505510023";
   const defaultMsg = encodeURIComponent(
     process.env.NEXT_PUBLIC_WHATSAPP_DEFAULT_MSG ||
       "Hello OAKS AFRICA GROUP, I would like to enquire about your engineering and construction services."

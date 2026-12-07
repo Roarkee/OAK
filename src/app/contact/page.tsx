@@ -5,7 +5,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Contact & Project Enquiries | OAKS AFRICA GROUP",
   description:
-    "Get in touch with OAKS AFRICA GROUP's engineering and commercial estimation desk. Request quotations, discuss tenders, or visit our Addis Ababa headquarters.",
+    "Get in touch with OAKS AFRICA GROUP's engineering and commercial estimation desk. Request quotations, discuss tenders, or visit our Airport City headquarters.",
 };
 
 export default function ContactPage() {

@@ -17,7 +17,7 @@ const FALLBACK_VACANCIES: VacancyItem[] = [
     title: "Senior Structural Project Engineer (High-Rise)",
     slug: "senior-structural-project-engineer",
     department: "Structural Engineering",
-    location: "Addis Ababa, Ethiopia (Head Office & Sites)",
+    location: "Oaks Tower, 7th Floor, Airport City, Accra, Ghana",
     employmentType: "Full-time",
     description: "Lead the structural analysis, finite element modeling (ETABS/SAFE), and design execution for 20+ storey reinforced concrete and post-tensioned commercial towers.",
     requirements: [
@@ -59,7 +59,7 @@ const FALLBACK_VACANCIES: VacancyItem[] = [
     title: "BIM Architectural Coordinator (Revit)",
     slug: "bim-architectural-coordinator",
     department: "Design & Innovation",
-    location: "Addis Ababa, Ethiopia",
+    location: "Oaks Tower, 7th Floor",
     employmentType: "Full-time",
     description: "Coordinate 3D multi-discipline Building Information Models (BIM) across architectural, structural, and building services disciplines to resolve spatial clashes prior to fabrication.",
     requirements: [
@@ -78,7 +78,7 @@ const FALLBACK_VACANCIES: VacancyItem[] = [
     title: "Graduate Structural Engineering Intern",
     slug: "graduate-engineering-intern-civil-structural",
     department: "Structural Engineering",
-    location: "Addis Ababa, Ethiopia",
+    location: "Oaks Tower, 7th Floor",
     employmentType: "Internship (6 Months)",
     description: "A fast-track engineering rotational internship offering hands-on exposure to structural calculations, CAD drafting, material testing laboratories, and live construction sites.",
     requirements: [

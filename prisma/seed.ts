@@ -70,10 +70,10 @@ async function main() {
         },
       ],
       address: "Oaks Tower, 7th Floor, Bole Commercial Corridor",
-      cityCountry: "Addis Ababa, Ethiopia",
+      cityCountry: "Airport City, Ghana",
       email: "info@oaksafricagroup.com",
-      phone: "+251 91 123 4567",
-      whatsapp: "+251911234567",
+      phone: "+233 50 551 0023",
+      whatsapp: "+233505510023",
       businessHours: "Monday - Friday: 8:00 AM - 5:30 PM | Saturday: 8:30 AM - 1:00 PM",
       googleMapsEmbedUrl:
         "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3940.540114757672!2d38.789123!3d8.995432!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b8504f275e7a9%3A0x6b7724bc24bf8f6b!2sBole%20Rd%2C%20Addis%20Ababa!5e0!3m2!1sen!2set!4v1710000000000!5m2!1sen!2set",
@@ -253,7 +253,7 @@ async function main() {
       slug: "the-obsidian-executive-towers",
       title: "The Obsidian Executive Towers",
       categorySlug: "commercial",
-      location: "Financial District, Addis Ababa",
+      location: "Airport City, Ghana",
       status: "Completed",
       year: "2025",
       client: "East Africa Commercial Holdings",
@@ -275,7 +275,7 @@ async function main() {
       slug: "aura-heights-luxury-residences",
       title: "Aura Heights Luxury Residences",
       categorySlug: "residential",
-      location: "Bole Hills, Addis Ababa",
+      location: "Oaks Tower, 7th Floor",
       status: "Completed",
       year: "2024",
       client: "Aura Prime Developments",
@@ -336,7 +336,7 @@ async function main() {
       slug: "crestline-financial-center",
       title: "Crestline Financial Center",
       categorySlug: "commercial",
-      location: "Central Business District, Addis Ababa",
+      location: "Oaks Tower, 7th Floor",
       status: "Ongoing",
       year: "2026",
       client: "Crestline Banking Corporation",
@@ -527,7 +527,7 @@ async function main() {
       title: "OAKS AFRICA GROUP Awarded 32-Storey Crestline Financial Center Contract",
       summary:
         "The landmark contract reinforces OAKS AFRICA GROUP's status as the principal contractor of choice for high-rise seismic-rated commercial developments in East Africa.",
-      content: `OAKS AFRICA GROUP has been officially awarded the engineering, procurement, and construction (EPC) contract for the Crestline Financial Center in Addis Ababa's burgeoning financial district.
+      content: `OAKS AFRICA GROUP has been officially awarded the engineering, procurement, and construction (EPC) contract for the Crestline Financial Center in Airport City's burgeoning financial district.
 
 The 32-storey commercial banking headquarters will feature state-of-the-art seismic engineering, a tuned mass damper system, and high-performance double-glazed solar thermal curtain walls designed to achieve LEED Platinum certification.
 
@@ -602,7 +602,7 @@ Investing in resilient subsurface drainage at project inception reduces long-ter
       title: "Senior Structural Project Engineer",
       slug: "senior-structural-project-engineer",
       department: "Structural Engineering",
-      location: "Addis Ababa, Ethiopia (Head Office & Sites)",
+      location: "Oaks Tower, 7th Floor, Airport City, Accra, Ghana",
       employmentType: "Full-time",
       description:
         "We are seeking an exceptional Senior Structural Engineer to lead the analysis, design, and construction supervision of high-rise commercial structures and seismic-resistant developments.",
@@ -625,7 +625,7 @@ Investing in resilient subsurface drainage at project inception reduces long-ter
       title: "Senior Project Architect",
       slug: "senior-project-architect",
       department: "Architectural & Engineering Design",
-      location: "Addis Ababa, Ethiopia",
+      location: "Oaks Tower, 7th Floor",
       employmentType: "Full-time",
       description:
         "Lead architectural design development, client workshops, and construction documentation for signature commercial, residential, and institutional developments.",
@@ -669,7 +669,7 @@ Investing in resilient subsurface drainage at project inception reduces long-ter
       title: "Graduate Engineering Intern — Civil / Structural",
       slug: "graduate-engineering-intern-civil-structural",
       department: "Engineering Development Program",
-      location: "Addis Ababa, Ethiopia",
+      location: "Oaks Tower, 7th Floor",
       employmentType: "Internship",
       description:
         "A premier 12-month structured rotational internship program for outstanding recent graduates passionate about structural engineering, civil infrastructure, and modern project management.",
@@ -757,7 +757,7 @@ Investing in resilient subsurface drainage at project inception reduces long-ter
       referenceNumber: "OAK-26-8812",
       name: "Solomon Tarekegn",
       email: "s.tarekegn@apexlogistics.com",
-      phone: "+251 91 234 5678",
+      phone: "+233 50 551 0023",
       company: "Apex Logistics & Freight Hub",
       category: "Industrial",
       location: "Mojo Logistics Center",
@@ -784,11 +784,11 @@ Investing in resilient subsurface drainage at project inception reduces long-ter
       referenceNumber: "RFQ-26-4591",
       name: "Dr. Alemayehu Woldu",
       email: "alemayehu@ethioproperties.et",
-      phone: "+251 92 888 7766",
+      phone: "+233 50 551 0023",
       company: "Ethio Premier Developments",
       projectTitle: "The View Residences — 16 Storey Tower",
       category: "Residential",
-      location: "Kazanchis, Addis Ababa",
+      location: "Oaks Tower, 7th Floor",
       scopeOfWork:
         "Full civil and structural engineering, core and shell execution, 2 basement parking levels, post-tensioned slabs, and complete MEP installation.",
       technicalSpecs: "Targeting Eurocode 2 & 8 seismic compliance. 50 MPa self-compacting concrete specified for structural core columns.",

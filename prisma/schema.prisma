@@ -150,10 +150,10 @@ model CompanyInformation {
   mission            String   @db.Text
   coreValues         Json     // Array of { title: string, description: string, icon: string }
   address            String
-  cityCountry        String   @default("Addis Ababa, Ethiopia")
+  cityCountry        String   @default("Airport City, Ghana")
   email              String   @default("info@oaksafricagroup.com")
-  phone              String   @default("+251 91 123 4567")
-  whatsapp           String   @default("+251911234567")
+  phone              String   @default("+233 50 551 0023")
+  whatsapp           String   @default("+233505510023")
   businessHours      String   @default("Mon - Fri: 8:00 AM - 5:30 PM | Sat: 8:30 AM - 1:00 PM")
   googleMapsEmbedUrl String?  @db.Text
   linkedin           String?

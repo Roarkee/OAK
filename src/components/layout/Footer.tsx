@@ -212,7 +212,7 @@ export function Footer() {
               <div className="flex items-center space-x-3">
                 <Phone className="w-4 h-4 text-brand-gold shrink-0" />
                 <a href="tel:+251911234567" className="hover:text-white transition-colors">
-                  +251 91 123 4567
+                  +233 50 551 0023
                 </a>
               </div>
               <div className="flex items-center space-x-3">

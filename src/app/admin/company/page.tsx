@@ -166,7 +166,7 @@ export default async function AdminCompanyPage() {
             </label>
             <input
               name="address"
-              defaultValue={company?.address || "Oaks Tower, 7th Floor, Bole Commercial Corridor, Addis Ababa"}
+              defaultValue={company?.address || "Oaks Tower, 7th Floor, Airport City, Accra, Ghana"}
               required
               className="w-full px-3.5 py-2.5 border rounded-sm focus:border-brand-gold"
             />
@@ -203,7 +203,7 @@ export default async function AdminCompanyPage() {
             </label>
             <input
               name="phone"
-              defaultValue={company?.phone || "+251 91 123 4567"}
+              defaultValue={company?.phone || "+233 50 551 0023"}
               required
               className="w-full px-3.5 py-2.5 border rounded-sm focus:border-brand-gold"
             />

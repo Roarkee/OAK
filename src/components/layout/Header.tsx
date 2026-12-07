@@ -72,7 +72,7 @@ export function Header() {
               className="flex items-center space-x-1.5 text-white/80 hover:text-brand-gold transition-colors"
             >
               <Phone className="w-3.5 h-3.5 text-brand-gold" />
-              <span>+251 91 123 4567</span>
+              <span>+233 50 551 0023</span>
             </a>
             <div className="h-3 w-px bg-white/20"></div>
             <a 
@@ -84,7 +84,7 @@ export function Header() {
             </a>
           </div>
           <div className="flex items-center space-x-4">
-            <span className="text-white/60">Bole Commercial Corridor, Addis Ababa</span>
+            <span className="text-white/60">Oaks Tower, 7th Floor, Airport City</span>
             <div className="h-3 w-px bg-white/20"></div>
             <Link 
               href="/documents" 

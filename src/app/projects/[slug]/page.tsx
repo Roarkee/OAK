@@ -109,12 +109,12 @@ export default async function ProjectDetailPage({ params }: { params: { slug: st
         slug: "oaks-apex-financial-tower",
         title: "OAKS Apex Financial Tower",
         category: "Commercial",
-        location: "Bole Commercial District, Addis Ababa",
+        location: "Oaks Tower, 7th Floor, Airport City, Accra",
         status: "Completed",
         year: "2024",
         client: "Apex Financial Holdings",
         scopeOfWork: "Subterranean diaphragm retaining walls, 28-storey post-tensioned floor slab framing, high-performance double-glazed solar envelope, and complete MEP building management system.",
-        description: "A 28-storey Grade-A corporate headquarters engineered to define the skyline of Addis Ababa's financial corridor. Incorporating post-tensioned floor slabs that allow unobstructed 14-meter clear spans without intermediate columns, this development maximizes tenant interior flexibility while achieving exceptional seismic performance.\n\nThe facade incorporates unitized double-glazed panels with ceramic frit solar shading, reducing annual HVAC cooling loads by 34%. Dual subterranean basement levels house high-capacity automated car parking, stormwater retention tanks, and standby emergency generation infrastructure.",
+        description: "A 28-storey Grade-A corporate headquarters engineered to define the skyline of Airport City's financial corridor. Incorporating post-tensioned floor slabs that allow unobstructed 14-meter clear spans without intermediate columns, this development maximizes tenant interior flexibility while achieving exceptional seismic performance.\n\nThe facade incorporates unitized double-glazed panels with ceramic frit solar shading, reducing annual HVAC cooling loads by 34%. Dual subterranean basement levels house high-capacity automated car parking, stormwater retention tanks, and standby emergency generation infrastructure.",
         coverImage: "https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=1600&q=85",
         images: [
           {
