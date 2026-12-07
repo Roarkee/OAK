@@ -1,4 +1,5 @@
 import React from "react";
+import { HeroIntro } from "@/components/website/HeroIntro";
 import { ConstructionJourneyHero } from "@/components/website/ConstructionJourneyHero";
 import { CompanyIntro } from "@/components/website/CompanyIntro";
 import { ServicesOverview } from "@/components/website/ServicesOverview";
@@ -60,25 +61,28 @@ export default async function HomePage() {
 
   return (
     <>
-      {/* 1. Cinematic Scroll-Driven Construction Hero */}
+      {/* 1. Introductory hero content */}
+      <HeroIntro />
+
+      {/* 2. Cinematic Scroll-Driven Construction Journey */}
       <ConstructionJourneyHero />
 
-      {/* 2. Company Introduction: Engineering Solutions. Lasting Impact. */}
+      {/* 3. Company Introduction: Engineering Solutions. Lasting Impact. */}
       <CompanyIntro />
 
-      {/* 3. Services Overview: 5 Core Engineering Capabilities */}
+      {/* 4. Services Overview: 5 Core Engineering Capabilities */}
       <ServicesOverview />
 
-      {/* 4. Featured Projects: Curated Architectural Milestones */}
+      {/* 5. Featured Projects: Curated Architectural Milestones */}
       <FeaturedProjectsSection projects={dbProjects || FEATURED_PROJECTS} />
 
-      {/* 5. Why Choose Us: Differentiating Engineering Capabilities */}
+      {/* 6. Why Choose Us: Differentiating Engineering Capabilities */}
       <WhyChooseUs />
 
-      {/* 6. Call to Action: Let's Build Something Exceptional Together */}
+      {/* 7. Call to Action: Let's Build Something Exceptional Together */}
       <CtaSection />
 
-      {/* 7. News & Insights: Technical Perspectives & Project Updates */}
+      {/* 8. News & Insights: Technical Perspectives & Project Updates */}
       <NewsSection articles={dbArticles || SAMPLE_ARTICLES} />
     </>
   );
